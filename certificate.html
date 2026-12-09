@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Certifications</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+    z-index:-1;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#ddd;
+    font-size:18px;
+}
+
+.gallery{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    padding:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.content h2{
+    margin-bottom:10px;
+}
+
+.content p{
+    color:#ddd;
+    margin-bottom:15px;
+}
+
+.viewBtn{
+    width:100%;
+    padding:12px;
+    border:2px solid white;
+    background:transparent;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.viewBtn:hover{
+    background:white;
+    color:black;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.95);
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:999;
+}
+
+.slider{
+    width:80%;
+    max-width:900px;
+    height:70vh;
+    position:relative;
+}
+
+.slider img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    display:none;
+}
+
+.slider img.active{
+    display:block;
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:45px;
+    cursor:pointer;
+}
+
+.prev,.next{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    border:none;
+    background:none;
+    color:white;
+    font-size:60px;
+    cursor:pointer;
+}
+
+.prev{
+    left:30px;
+}
+
+.next{
+    right:30px;
+}
+
+.details{
+    text-align:center;
+    margin-top:20px;
+}
+
+.details h2{
+    font-size:30px;
+}
+
+.details h4{
+    color:#ccc;
+    margin:8px 0;
+}
+
+.details p{
+    color:#ddd;
+    max-width:700px;
+}
+
+.back-home{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+
+    display:inline-block;
+    padding:5px 10px;
+
+    border:1.5px solid #fff;
+    background:transparent;
+    color:#fff;
+
+    text-decoration:none;
+    font-weight:400;
+    border-radius:8px;
+
+    transition:.3s;
+    z-index:1000;
+}
+
+.back-home:hover{
+    background:#fff;
+    color:#000;
+    transform:scale(1.05);
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="backbg3.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<header>
+<h1>🏆 My Certifications</h1>
+<p>Click any certificate to view details</p>
+</header>
+
+<section class="gallery">
+<!-- Certificate 1 -->
+<div class="card"
+data-title="NPTEL Marketing Analysis"
+data-inst="IIT Madras"
+data-desc="Elite Certification in Marketing Analysis offered through NPTEL by IIT Madras."
+data-image="ma nptel certi.jpeg">
+
+    <img src="ma nptel certi.jpeg" alt="Marketing Analysis">
+
+    <div class="content">
+        <h2>NPTEL Marketing Analysis</h2>
+        <p>IIT Madras</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+
+<!-- Certificate 2 -->
+<div class="card"
+data-title="Introduction to Machine Learning"
+data-inst="IIT Kharagpur"
+data-desc="Successfully completed the NPTEL course 'Introduction to Machine Learning' offered by IIT Kharagpur."
+data-image="ml nptel cert.jpeg">
+
+    <img src="ml nptel cert.jpeg" alt="Machine Learning">
+
+    <div class="content">
+        <h2>Introduction to Machine Learning</h2>
+        <p>IIT Kharagpur</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+
+<!-- Certificate 3 -->
+<div class="card"
+data-title="Bits and Bytes of Computer Networking"
+data-inst="Coursera"
+data-desc="Completed the Coursera course 'The Bits and Bytes of Computer Networking'."
+data-image="Bits n Byte.jpeg">
+
+    <img src="Bits n Byte.jpeg" alt="Bits and Bytes">
+
+    <div class="content">
+        <h2>Bits & Bytes</h2>
+        <p>Coursera</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+
+<!-- Certificate 4 -->
+<div class="card"
+data-title="Canva 5 Designs Milestone"
+data-inst="Canva"
+data-desc="Successfully created 5 creative designs on Canva."
+data-image="c 5 cert.jpeg">
+
+    <img src="c 5 cert.jpeg" alt="Canva 5">
+
+    <div class="content">
+        <h2>Canva 5 Designs</h2>
+        <p>Canva</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+
+<!-- Certificate 5 -->
+<div class="card"
+data-title="Canva 50 Designs Milestone"
+data-inst="Canva"
+data-desc="Successfully created 50 creative designs on Canva, demonstrating creativity and design skills."
+data-image="c 50 cert.jpeg">
+
+    <img src="c 50 cert.jpeg" alt="Canva 50">
+
+    <div class="content">
+        <h2>Canva 50 Designs</h2>
+        <p>Canva</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+
+<!-- Certificate 6 -->
+<div class="card"
+data-title="Canva 100 Designs Milestone"
+data-inst="Canva"
+data-desc="Successfully created 100 creative designs on Canva, showcasing consistency and graphic design skills."
+data-image="c 100 cert.jpeg">
+
+    <img src="c 100 cert.jpeg" alt="Canva 100">
+
+    <div class="content">
+        <h2>Canva 100 Designs</h2>
+        <p>Canva</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+<!-- Certificate -->
+<div class="card"
+data-title="Campus Ambassador"
+data-inst="Kshitij, IIT Kharagpur"
+data-desc="Successfully served as a Campus Ambassador for Kshitij, the annual techno-management fest of IIT Kharagpur. Contributed to event promotion, student engagement, and campus outreach activities."
+data-image="kgp cert.jpeg">
+
+    <img src="kgp cert.jpeg" alt="Kshitij IIT Kharagpur Certificate">
+
+    <div class="content">
+        <h2>Campus Ambassador</h2>
+        <p>Kshitij, IIT Kharagpur</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+<!-- Certificate -->
+<div class="card"
+data-title="Power BI"
+data-inst="Microsoft / Skill Development"
+data-desc="Successfully completed the Power BI certification, gaining practical knowledge in data visualization, dashboard creation, business intelligence, and data analysis."
+data-image="power bi cert.jpeg">
+
+    <img src="power bi cert.jpeg" alt="Power BI Certificate">
+
+    <div class="content">
+        <h2>Power BI</h2>
+        <p>Microsoft</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+<!-- Certificate -->
+<div class="card"
+data-title="Microsoft Learn Student Ambassador"
+data-inst="Microsoft"
+data-desc="Recognized as a Microsoft Learn Student Ambassador for actively learning Microsoft technologies, participating in technical events, and contributing to the student developer community."
+data-image="microsoft amb cert.jpeg">
+
+    <img src="microsoft amb cert.jpeg" alt="Microsoft Learn Student Ambassador Certificate">
+
+    <div class="content">
+        <h2>Microsoft Learn Student Ambassador</h2>
+        <p>Microsoft</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+
+</div>
+
+<!-- Certificate: Solution Challenge -->
+<div class="card"
+data-title="Solution Challenge"
+data-inst="Google"
+data-desc="Participated in the Google Solution Challenge and worked on developing an innovative solution."
+data-image="solution cert.jpeg">
+
+    <img src="solution cert.jpeg" alt="Solution Challenge Certificate">
+
+    <div class="content">
+        <h2>Solution Challenge</h2>
+        <p>Google</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+</div>
+
+
+<!-- Certificate: Google Summer -->
+<div class="card"
+data-title="Google Summer Certificate"
+data-inst="Google"
+data-desc="Certificate of participation and achievement in Google Summer activities."
+data-image="g summer cert.jpeg">
+
+    <img src="g summer cert.jpeg" alt="Google Summer Certificate">
+
+    <div class="content">
+        <h2>Google Summer Certificate</h2>
+        <p>Google</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+</div>
+
+
+<!-- Certificate: Python Vidhyarthi -->
+<div class="card"
+data-title="Python Vidhya"
+data-inst="Python Vidhya"
+data-desc="Successfully completed Python Vidhya certification."
+data-image="python vidhya cert .jpeg">
+
+    <img src="python vidhya cert .jpeg" alt="Python Vidhya Certificate">
+
+    <div class="content">
+        <h2>Python Vidhya</h2>
+        <p>Python Vidhya</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+</div>
+
+
+<!-- Certificate: VIT B Management -->
+<div class="card"
+data-title="VIT B Management Certificate"
+data-inst="VIT Bhopal"
+data-desc="Certificate of participation in VIT Bhopal management activities."
+data-image="vit b mangment cert.jpeg">
+
+    <img src="vit b mangment cert.jpeg" alt="VIT B Management Certificate">
+
+    <div class="content">
+        <h2>VIT B Management</h2>
+        <p>VIT Bhopal</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+</div>
+
+
+<!-- Certificate: Google Cloud -->
+<div class="card"
+data-title="Google Cloud Certificate"
+data-inst="Google Cloud"
+data-desc="Successfully completed Google Cloud learning activities."
+data-image="g cloud cert.jpeg">
+
+    <img src="g cloud cert.jpeg" alt="Google Cloud Certificate">
+
+    <div class="content">
+        <h2>Google Cloud</h2>
+        <p>Google Cloud</p>
+        <button class="viewBtn">View Details</button>
+    </div>
+</div>
+
+
+</section>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+
+<span class="close">&times;</span>
+
+<button class="prev">&#10094;</button>
+
+<div class="slider" id="slider"></div>
+
+<button class="next">&#10095;</button>
+
+<div class="details">
+    <h2 id="title"></h2>
+    <h4 id="inst"></h4>
+    <p id="desc"></p>
+</div>
+
+</div>
+
+<a href="index.html" class="back-home">Back</a>
+<script>
+const cards = document.querySelectorAll(".card");
+const slider = document.getElementById("slider");
+
+const modal = document.getElementById("modal");
+const title = document.getElementById("title");
+const inst = document.getElementById("inst");
+const desc = document.getElementById("desc");
+
+const closeBtn = document.querySelector(".close");
+const prevBtn = document.querySelector(".prev");
+const nextBtn = document.querySelector(".next");
+
+let current = 0;
+
+// Create slider images
+cards.forEach((card, index) => {
+    const img = document.createElement("img");
+    img.src = card.dataset.image;
+
+    if(index === 0){
+        img.classList.add("active");
+    }
+
+    slider.appendChild(img);
+});
+
+const sliderImages = slider.querySelectorAll("img");
+
+function updateSlider(){
+
+    sliderImages.forEach(img => img.classList.remove("active"));
+
+    sliderImages[current].classList.add("active");
+
+    title.textContent = cards[current].dataset.title;
+    inst.textContent = cards[current].dataset.inst;
+    desc.textContent = cards[current].dataset.desc;
+}
+
+// Open Modal
+cards.forEach((card,index)=>{
+
+    card.querySelector(".viewBtn").addEventListener("click",()=>{
+
+        current=index;
+
+        updateSlider();
+
+        modal.style.display="flex";
+
+    });
+
+});
+
+// Next
+nextBtn.addEventListener("click",()=>{
+
+    current=(current+1)%cards.length;
+
+    updateSlider();
+
+});
+
+// Previous
+prevBtn.addEventListener("click",()=>{
+
+    current=(current-1+cards.length)%cards.length;
+
+    updateSlider();
+
+});
+
+// Close
+closeBtn.addEventListener("click",()=>{
+
+    modal.style.display="none";
+
+});
+
+window.addEventListener("click",(e)=>{
+
+    if(e.target===modal){
+
+        modal.style.display="none";
+
+    }
+
+});
+
+// Keyboard
+document.addEventListener("keydown",(e)=>{
+
+    if(modal.style.display!=="flex") return;
+
+    if(e.key==="ArrowRight"){
+
+        current=(current+1)%cards.length;
+
+        updateSlider();
+
+    }
+
+    if(e.key==="ArrowLeft"){
+
+        current=(current-1+cards.length)%cards.length;
+
+        updateSlider();
+
+    }
+
+    if(e.key==="Escape"){
+
+        modal.style.display="none";
+
+    }
+
+});
+
+// Slow background video
+const video=document.getElementById("bg-video");
+
+video.playbackRate=0.5;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio | Sumaiya Shabab</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#fff;
+overflow-x:hidden;
+}
+
+#bg-video{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.55);
+backdrop-filter:blur(3px);
+z-index:-1;
+}
+
+header{
+padding:70px 20px 40px;
+text-align:center;
+animation:fadeDown 1s;
+}
+
+.profile{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid rgba(47, 36, 51, 0.8);
+box-shadow:0 0 30px rgba(255,255,255,.35);
+transition:.4s;
+}
+
+.profile:hover{
+transform:scale(1.05);
+}
+
+h1{
+margin-top:25px;
+font-size:48px;
+font-weight:700;
+}
+
+.subtitle{
+margin-top:12px;
+font-size:20px;
+color:#ddd;
+max-width:850px;
+margin-inline:auto;
+line-height:1.7;
+}
+
+/* ===== Cards ===== */
+
+main{
+width:92%;
+max-width:1300px;
+margin:40px auto 70px;
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+flex:0 0 280px;
+width:280px;
+min-height:360px;
+
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.15);
+border-radius:22px;
+
+padding:35px 25px;
+
+backdrop-filter:blur(12px);
+
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+align-items:center;
+
+text-align:center;
+cursor:pointer;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,.55);
+background:rgba(255,255,255,.12);
+}
+
+.card i{
+font-size:50px;
+margin-bottom:20px;
+color:#fff;
+}
+
+.card h2{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.card p{
+font-size:16px;
+line-height:1.7;
+color:#dfaaf9;
+margin-bottom:25px;
+flex:1;
+}
+
+.card a{
+display:inline-block;
+padding:12px 28px;
+background:#fff;
+color:#000;
+text-decoration:none;
+font-weight:600;
+border-radius:30px;
+transition:.3s;
+}
+
+.card a:hover{
+transform:scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#de9ffe;
+font-size:15px;
+background:rgba(0,0,0,.45);
+}
+
+@keyframes fadeDown{
+
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* ===== Responsive ===== */
+
+@media(max-width:1200px){
+
+.card{
+flex:0 0 260px;
+width:260px;
+}
+
+}
+
+@media(max-width:768px){
+
+.profile{
+width:140px;
+height:140px;
+}
+
+h1{
+font-size:34px;
+}
+
+.subtitle{
+font-size:17px;
+}
+
+main{
+gap:20px;
+}
+
+.card{
+flex:1 1 100%;
+max-width:420px;
+width:100%;
+min-height:auto;
+padding:30px 20px;
+}
+
+}
+
+@media(max-width:480px){
+
+.profile{
+width:120px;
+height:120px;
+}
+
+h1{
+font-size:28px;
+}
+
+.subtitle{
+font-size:15px;
+}
+
+.card h2{
+font-size:22px;
+}
+
+.card p{
+font-size:14px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop playsinline id="bg-video">
+<source src="backbg3.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<header>
+
+<img src="me.jpeg" class="profile">
+
+<h1>Hello, I'm <span>Sumaiya Shabab</span></h1>
+
+<p class="subtitle">
+Computer Science Engineering Student • Web Developer • Java Programmer • Graphic Designer
+</p>
+
+</header>
+
+<main>
+<div class="card">
+
+<i class="fas fa-user"></i>
+
+<h2>About Me</h2>
+
+<p>
+Know more about me, my education, skills, experience, interests and certifications.
+</p>
+
+<a href="about.html">Explore</a>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-code"></i>
+
+<h2>Projects</h2>
+
+<p>
+Explore my web development, Java and academic projects along with source code and live demos.
+</p>
+
+<a href="projects.html">View Projects</a>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-palette"></i>
+
+<h2>Graphic Design</h2>
+
+<p>
+Browse my posters, social media creatives, event designs, Canva work and branding designs.
+</p>
+
+<a href="graphic-design.html">View Designs</a>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-award"></i>
+
+<h2>Certifications</h2>
+
+<p>
+View all my professional certifications from NPTEL, Google, Microsoft, Canva, Coursera and more.
+</p>
+
+<a href="certificate.html">View Certificates</a>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-envelope"></i>
+
+<h2>Contact Me</h2>
+
+<p>
+Want to collaborate or have an opportunity? Let's connect through Email, LinkedIn or GitHub.
+</p>
+
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div class="card">
+
+    <i class="fas fa-file-alt"></i>
+
+    <h2>Resume</h2>
+
+    <p>
+        View my latest resume to know more about my skills, projects and achievements.
+    </p>
+
+    <a href="SUMAIYA1234.pdf" target="_blank">
+        View Resume
+    </a>
+
+</div>
+
+</main>
+
+<footer>
+
+<p>
+© 2026 Sumaiya Shabab | Built with ❤️ 
+</p>
+
+</footer>
+
+<script>
+
+// Card Animation
+const cards = document.querySelectorAll(".card");
+
+cards.forEach((card, index) => {
+
+    card.style.opacity = "0";
+    card.style.transform = "translateY(40px)";
+
+    setTimeout(() => {
+
+        card.style.transition = "all .6s ease";
+        card.style.opacity = "1";
+        card.style.transform = "translateY(0)";
+
+    }, index * 180);
+
+});
+
+// Slow Background Video
+const video = document.getElementById("bg-video");
+
+if(video){
+    video.playbackRate = 0.5;
+}
+
+// Overlay Effect
+window.addEventListener("scroll", () => {
+
+    const scroll = window.scrollY;
+
+    document.querySelector(".overlay").style.background =
+    `rgba(0,0,0,${0.55 + scroll / 2500})`;
+
+});
+
+</script>
+
+</body>
+</html>

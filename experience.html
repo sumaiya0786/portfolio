@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experience | Sumaiya Shabab</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Roboto',sans-serif;
+    color:white;
+    
+}
+
+header{
+    background:rgba(0,0,0,.75);
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:18px;
+    color:#ddd;
+}
+
+.experience-container{
+    width:90%;
+    max-width:1100px;
+    margin:50px auto;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.experience-box{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    padding:30px;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.experience-box:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,.12);
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.experience-box h3{
+    color:#ffffff;
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.role{
+    color:#d860f3;
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:12px;
+}
+
+.experience-box p{
+    color:#ddd;
+    line-height:1.7;
+    font-size:17px;
+}
+
+.back-button{
+    display:inline-block;
+    margin:40px;
+    padding:12px 28px;
+    text-decoration:none;
+    color:rgb(198, 121, 234);
+    background:#111;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.back-button:hover{
+    background:#333;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.3rem;
+}
+
+.experience-box{
+    padding:20px;
+}
+
+.experience-box h3{
+    font-size:24px;
+}
+
+}
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+</style>
+
+</head>
+
+<body>
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="backbg3.mp4" type="video/mp4">
+</video>
+<header>
+
+<h1>My Experience</h1>
+
+<p>Professional experiences, leadership roles, and technical contributions throughout my journey.</p>
+
+</header>
+
+<section class="experience-container">
+
+    
+
+    <!-- Bihar Vihan -->
+
+    <div class="experience-box">
+
+        <h3>Bihar Vihaan</h3>
+
+        <p class="role">Graphic Design Intern</p>
+
+        <p>
+            Worked as a Graphic Design Intern, creating visual content for various marketing materials, improving brand consistency, and collaborating with the design team to develop engaging and effective visual solutions.
+        </p>
+
+    </div>
+
+    <!-- Matrix Club -->
+
+    <div class="experience-box">
+
+        <h3>Matrix Club, VIT Bhopal</h3>
+
+        <p class="role">Technical Team Member</p>
+
+        <p>
+            Served as a Technical Team Member, assisting in organizing technical events, collaborating on projects, and supporting coding workshops and club activities within the university.
+        </p>
+
+    </div>
+    <!-- Kshitij -->
+
+    <div class="experience-box">
+
+        <h3>Kshitij, IIT Kharagpur</h3>
+
+        <p class="role">Student Ambassador</p>
+
+        <p>
+            Served as a Student Ambassador for Kshitij, the annual techno-management festival of IIT Kharagpur. Promoted technical events, coordinated campus outreach, and encouraged student participation in competitions and workshops.
+        </p>
+
+    </div>
+
+</section>
+
+<a href="index.html" class="back-button">← Back to Home</a>
+
+</body>
+</html>
