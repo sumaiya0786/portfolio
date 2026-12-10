@@ -1,69 +1,78 @@
-# ✨ Sumaiya Shabab | Personal Portfolio
+# ✨ Sumaiya Shabab
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Portfolio-Live-41491F?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/Portfolio-Live-41491F?style=for-the-badge\&logo=render\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/HTML5-Developer-orange?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Developer-orange?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-Designer-blue?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Designer-blue?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-Creator-yellow?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Creator-yellow?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
+### Full Stack Developer | Java | AI Enthusiast
 
-\<p align="center">   \<b>Code. Create. Innovate. Repeat.\</b>   \<br/>   A little space on the internet where technology meets creativity. \</p>
+![Portfolio](https://img.shields.io/badge/Portfolio-Live-41491F?style=for-the-badge&logo=render&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-\<p align="center">   🌐 \<b>Explore My Portfolio\</b>   \<br/>   \<a href="[https://portfolio-5ux9.onrender.com/](https://portfolio-5ux9.onrender.com/)">portfolio-5ux9.onrender.com\</a> \</p>
+**Turning ideas into experiences, and code into solutions.**
+
+🌐 **[EXPLORE MY PORTFOLIO](https://portfolio-5ux9.onrender.com/)**
 
 ---
 
 ## 👩‍💻 About Me
 
-Hey! I'm **Sumaiya Shabab**, a Computer Science Engineering student passionate about building meaningful digital experiences.
+Hey! I'm **Sumaiya Shabab**, a Computer Science Engineering student passionate about software development, problem-solving and building meaningful digital products.
 
-I'm interested in full-stack development, Java programming, problem-solving, and creative design. I enjoy turning ideas into functional applications and experimenting with technologies that make products more useful.
+I enjoy working across the full stack, exploring AI-powered applications and creating intuitive user experiences.
 
-This portfolio is a reflection of my learning journey, technical projects, creative work, and achievements.
+My goal is simple: Keep learning, keep building, and create technology that solves real-world problems.
 
-## 🚀 What's Inside?
+## ⚡ Tech Stack
 
-| Section           | What's Included                                 |
-| ----------------- | ----------------------------------------------- |
-| 👋 About Me       | My introduction, education and journey          |
-| 💻 Projects       | Development projects, ideas and implementations |
-| 🎨 Graphic Design | Posters, branding and creative designs          |
-| 🏆 Certifications | Courses, achievements and credentials           |
-| 📄 Resume         | My professional resume                          |
-| 📬 Contact        | Ways to connect and collaborate                 |
+**Languages**
 
-## 🛠️ Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+**Frontend**
 
-**Core Technologies:** HTML5 · CSS3 · JavaScript
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-## 🌟 Featured Projects
+**Backend & Database**
 
-Some projects showcased in my portfolio:
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-- **AI JobAssist** – An AI-powered job application assistant.
-- **Last-Mile Delivery Tracker** – A full-stack delivery management platform.
-- **FlatMate Finder** – A platform designed to help people discover compatible flatmates.
-- **Food Delivery Website** – A full-stack food ordering experience.
-- **Deepfake Audio Detection** – An audio classification project.
-- **Spotify Clone** – A music streaming interface.
+## 🚀 Featured Projects
 
-## 🎯 Purpose
+| Project | Description |
+|---|---|
+| 🏠 **FlatMate Finder** | Find compatible flatmates based on lifestyle and preferences. |
+| 🤖 **AI JobAssist** | AI-powered job application assistant. |
+| 🚚 **Last-Mile Delivery Tracker** | Full-stack delivery tracking platform. |
+| 🍔 **Foodie** | Food-related web application. |
+| 🎵 **Spotify Clone** | Music streaming interface. |
+| 🔍 **Deepfake Audio Detection** | Audio classification project. |
 
-This portfolio is more than just a collection of projects. It represents my continuous learning, experimentation, creativity, and growth as a developer.
+## 🎯 My Philosophy
 
-## 🌐 Live Website
+> Build with purpose. Learn continuously. Improve consistently.
 
-\<p align="center">   \<a href="[https://portfolio-5ux9.onrender.com/](https://portfolio-5ux9.onrender.com/)">     \<img src="[https://img.shields.io/badge/VISIT_MY_PORTFOLIO-41491F?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/VISIT_MY_PORTFOLIO-41491F?style=for-the-badge\&logo=render\&logoColor=white)" />   \</a> \</p>
+Every project is an opportunity to learn something new, solve a problem and become a better developer.
 
-## 🤝 Let's Connect
+## 🌐 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://tinyurl.com/linkedin07ss](https://tinyurl.com/linkedin07ss)">LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/sumaiya0786](https://github.com/sumaiya0786)">GitHub\</a> •
-&#x20; \<a href="mailto\:sumaiyashabab815\@gmail.com">Email\</a>
-\</p>
+[![Portfolio](https://img.shields.io/badge/Website-41491F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-5ux9.onrender.com/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sumaiya0786)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://tinyurl.com/linkedin07ss)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumaiyashabab815@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Designed with creativity. Built with curiosity. Driven by code. 💚\</b>
-&#x20; \<br/>
-&#x20; © 2026 Sumaiya Shabab. All Rights Reserved.
-\</p>
+⭐ **Thanks for visiting my corner of the internet!**
+
+*Designed with creativity. Built with curiosity. Driven by code.*
+
+© 2026 Sumaiya Shabab
