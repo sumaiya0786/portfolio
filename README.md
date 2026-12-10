@@ -29,9 +29,7 @@ This portfolio is a reflection of my learning journey, technical projects, creat
 
 ## 🛠️ Tech Stack
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
 
 **Core Technologies:** HTML5 · CSS3 · JavaScript
 
